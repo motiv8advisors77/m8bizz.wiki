@@ -1,5 +1,3 @@
-wiki/Troubleshooting.md
-
 md
 # Troubleshooting
 
