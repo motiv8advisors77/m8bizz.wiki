@@ -79,3 +79,34 @@ For more details, see:
 - [Deployment](Deployment) - Production deployment
 
 Please confirm you want Copilot to make this change in the motiv8advisors77/m8bizz repository on the default branch.
+
+Backup and Recovery
+Manual Backup
+Go to Settings → Backups
+Click "Request backup"
+Download backup file when ready
+Restore from Backup
+Go to Settings → Backups
+Click "Restore" on a backup
+Choose target (creates new project or overwrites)
+Performance Tips
+Use indexes on frequently queried columns
+Paginate large queries with .range(start, end)
+Use filters early (before selecting)
+Enable RLS to improve security and query optimization
+Troubleshooting
+Cannot Connect to Supabase
+Check .env.local has correct credentials
+Verify Supabase project is active
+Check IP whitelist in Supabase firewall
+RLS Blocking All Queries
+Ensure RLS policies are correctly set up
+Check auth.uid() is available in auth context
+Temporarily disable RLS to debug (use anon key)
+Slow Queries
+Check if migrations were properly applied
+Add indexes to frequently filtered columns
+Use .select('*') only when needed; specify columns instead
+For more help, see [Troubleshooting](https://github.com/copilot/c/Troubleshooting) or Supabase docs at https://supabase.io/docs
+
+Code
